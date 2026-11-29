@@ -24,7 +24,10 @@ https://jisunahamed.github.io/game-by-torve-android/
 - 4-level procedural vehicle damage with part detachment
 - Traffic AI with lane following and obstacle avoidance
 - Impact effects: sparks, debris, glass, smoke, camera shake, slow-motion
-- 3 camera modes: Free Drive, Traffic Chaos, Destruction Challenge
+- 3 camera modes (third-person, first-person, cinematic)
+- Procedurally generated audio (engine, tire screech, impacts)
+- Graphics quality settings (Low/Medium/High) + performance monitor
+- 3 game modes: Free Drive, Traffic Chaos, Destruction Challenge
 - Mobile touch controls
 
 ## Tech
